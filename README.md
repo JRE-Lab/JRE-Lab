@@ -10,11 +10,15 @@ I work in IT support and administration for a hospital network. I am looking for
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/JRE-Lab/TALOS"><img src="https://raw.githubusercontent.com/JRE-Lab/TALOS/main/docs/images/critic-blocks-plan.png" alt="A plan to update two servers at once being rejected"></a><br><b><a href="https://github.com/JRE-Lab/TALOS">TALOS</a></b><br>AI agents plan a Windows Server update. Fixed code checks every step and rolls back if something breaks. <a href="https://github.com/JRE-Lab/talos-sandbox">Try the scripted browser demo</a>, which is where this picture comes from.</td>
+<td width="50%" valign="top"><a href="https://github.com/JRE-Lab/TALOS"><img src="https://raw.githubusercontent.com/JRE-Lab/TALOS/main/docs/images/critic-blocks-plan.png" alt="A plan to update two servers at once being rejected"></a><br><b><a href="https://github.com/JRE-Lab/TALOS">TALOS</a></b><br>AI agents plan a Windows Server update. Fixed code checks every step and rolls back if something breaks. The picture is from the scripted demo below.</td>
 <td width="50%" valign="top"><a href="https://github.com/JRE-Lab/erebus"><img src="https://raw.githubusercontent.com/JRE-Lab/erebus/main/docs/images/forecast-tree.png" alt="A forecast and the forecasts that branch from it"></a><br><b><a href="https://github.com/JRE-Lab/erebus">EREBUS</a></b><br>Turns questions about world events into forecasts, then measures how often they were right. The README covers what went wrong and how I fixed it.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/JRE-Lab/FSToolkit"><img src="https://raw.githubusercontent.com/JRE-Lab/FSToolkit/main/docs/images/graph-view.png" alt="A sample PC with its printers, services and disks shown as a graph"></a><br><b><a href="https://github.com/JRE-Lab/FSToolkit">FSToolkit</a></b><br>Windows app that helps IT support staff find and fix PC problems, with a tamper-evident log of every action.</td>
+<td valign="top"><a href="https://github.com/JRE-Lab/tmr"><img src="https://raw.githubusercontent.com/JRE-Lab/tmr/main/docs/images/lead-detail.png" alt="A home opened to show the reasons behind its score"></a><br><b><a href="https://github.com/JRE-Lab/tmr">TMR</a></b><br>Ranks homes by how likely the owner is to sell and explains every score. The AI writes the text but never sets a number. Runs on made-up sample data.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/JRE-Lab/talos-sandbox"><img src="https://raw.githubusercontent.com/JRE-Lab/talos-sandbox/main/docs/images/auto-heal.png" alt="A failed update being rolled back"></a><br><b><a href="https://github.com/JRE-Lab/talos-sandbox">TALOS Sandbox</a></b><br>Click through how TALOS plans, checks and rolls back an update, in your browser. Scripted scenarios, simulated servers.</td>
 <td valign="top"><a href="https://github.com/JRE-Lab/quant-kalshi"><img src="https://raw.githubusercontent.com/JRE-Lab/quant-kalshi/main/docs/images/report.png" alt="Report on whether a model is good enough to bet with"></a><br><b><a href="https://github.com/JRE-Lab/quant-kalshi">Quant-Kalshi</a></b><br>Tests whether a prediction model is good enough to bet with, and refuses to bet when it is not. Simulated markets only.</td>
 </tr>
 </table>
