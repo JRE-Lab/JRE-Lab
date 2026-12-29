@@ -19,7 +19,7 @@ I work in IT support and administration for a hospital network. I am looking for
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/JRE-Lab/hydra"><img src="https://raw.githubusercontent.com/JRE-Lab/hydra/main/docs/images/report.png" alt="A report showing which suspected contract bugs were proved"></a><br><b><a href="https://github.com/JRE-Lab/hydra">HYDRA</a></b><br>Looks for bugs in smart contracts and confirms only the ones it can prove, on a private in-memory blockchain.</td>
-<td valign="top"><a href="https://github.com/JRE-Lab/quant-kalshi"><img src="https://raw.githubusercontent.com/JRE-Lab/quant-kalshi/main/docs/images/report.png" alt="Report on whether a model is good enough to bet with"></a><br><b><a href="https://github.com/JRE-Lab/quant-kalshi">Quant-Kalshi</a></b><br>Tests whether a prediction model is good enough to bet with, and refuses to bet when it is not. Simulated markets only.</td>
+<td valign="top"><a href="https://github.com/JRE-Lab/quant-kalshi"><img src="https://raw.githubusercontent.com/JRE-Lab/quant-kalshi/main/docs/images/gate-check.png" alt="Live check of one market against 30 gates"></a><br><b><a href="https://github.com/JRE-Lab/quant-kalshi">Quant-Kalshi</a></b><br>The decision layer of my Bitcoin prediction market system. It reads live data and allows a bet only if 30 gates agree.</td>
 </tr>
 </table>
 
