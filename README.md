@@ -4,7 +4,7 @@ I build AI agent systems, with a background in IT, security and intelligence ana
 
 I work in IT support and administration for a hospital network. I am looking for roles in AI agent development, security and national-security technology.
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/james-ryan-elliott/) · JamesRyanElliott@proton.me
+**Contact:** [synetir.ai](https://synetir.ai/) · [LinkedIn](https://www.linkedin.com/in/james-ryan-elliott/) · JamesRyanElliott@proton.me
 
 ## Working projects
 
