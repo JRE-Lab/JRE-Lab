@@ -1,27 +1,39 @@
 # James Elliott
 
-**Applied AI and multi-agent systems, from a security and intelligence background.**
+I build AI agent systems, with a background in IT, security and intelligence analysis. I care most about the checks around the AI: what it may do, how you catch a mistake, and how the system recovers.
 
-I build autonomous, multi-agent AI systems, and I come at it from security and intelligence. My interest has always been the same: understanding how complex systems behave, then building something that acts on that understanding where it matters. I design and run systems on large language models and classical ML, and the part I care about most is the unglamorous half that decides whether a system can be trusted to run on its own: tool orchestration, guardrails, failure detection, and graceful recovery.
+I work in IT support and administration for a hospital network. I am looking for roles in AI agent development, security and national-security technology.
 
-### Selected projects
+**Contact:** [LinkedIn](https://www.linkedin.com/in/james-ryan-elliott/) · JamesRyanElliott@proton.me
 
-| Project | What it is |
-|---|---|
-| [**FSToolkit**](https://github.com/JRE-Lab/FSToolkit) | A .NET 8 WPF Windows administration toolkit: graph-driven console, 95 PowerShell actions, least-privilege operations, and a tamper-evident hash-chained audit log. A complete, buildable application. |
-| [**TALOS**](https://github.com/JRE-Lab/TALOS) | A multi-agent orchestrator that autonomously patches and self-heals a Windows Server fleet, with guardrails and automated rollback. Demonstrated on a live fleet: 46.6s fault detection, 5.3s recovery. |
-| [**quant-kalshi**](https://github.com/JRE-Lab/quant-kalshi) | A safety-first quantitative trading and risk system: a Brier-weighted model ensemble behind ~20 fail-closed risk gates and fractional-Kelly sizing. |
-| [**erebus**](https://github.com/JRE-Lab/erebus) | A multi-agent intelligence engine that builds competing theories about world events and adversarially red-teams each one through a seven-lens Shadow Board, with retrieval over pgvector. |
-| [**hydra**](https://github.com/JRE-Lab/hydra) | An autonomous vulnerability-research pipeline that chains static analysis, symbolic execution, and fuzzing, then validates each finding with a real forked-mainnet exploit before reporting. |
-| [**network-of-actors-mapping-lab**](https://github.com/JRE-Lab/network-of-actors-mapping-lab) | A hands-on intelligence-analysis lab for mapping actor networks from open sources: entity resolution and link analysis applied to topics like sanctions evasion. |
+## Working projects
 
-### Background
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/JRE-Lab/TALOS"><img src="https://raw.githubusercontent.com/JRE-Lab/TALOS/main/docs/images/critic-blocks-plan.png" alt="A plan to update two servers at once being rejected"></a><br><b><a href="https://github.com/JRE-Lab/TALOS">TALOS</a></b><br>AI agents plan a Windows Server update. Fixed code checks every step and rolls back if something breaks. <a href="https://github.com/JRE-Lab/talos-sandbox">Try the scripted browser demo</a>, which is where this picture comes from.</td>
+<td width="50%" valign="top"><a href="https://github.com/JRE-Lab/erebus"><img src="https://raw.githubusercontent.com/JRE-Lab/erebus/main/docs/images/forecast-tree.png" alt="A forecast and the forecasts that branch from it"></a><br><b><a href="https://github.com/JRE-Lab/erebus">EREBUS</a></b><br>Turns questions about world events into forecasts, then measures how often they were right. The README covers what went wrong and how I fixed it.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/JRE-Lab/FSToolkit"><img src="https://raw.githubusercontent.com/JRE-Lab/FSToolkit/main/docs/images/graph-view.png" alt="A sample PC with its printers, services and disks shown as a graph"></a><br><b><a href="https://github.com/JRE-Lab/FSToolkit">FSToolkit</a></b><br>Windows app that helps IT support staff find and fix PC problems, with a tamper-evident log of every action.</td>
+<td valign="top"><a href="https://github.com/JRE-Lab/quant-kalshi"><img src="https://raw.githubusercontent.com/JRE-Lab/quant-kalshi/main/docs/images/report.png" alt="Report on whether a model is good enough to bet with"></a><br><b><a href="https://github.com/JRE-Lab/quant-kalshi">Quant-Kalshi</a></b><br>Tests whether a prediction model is good enough to bet with, and refuses to bet when it is not. Simulated markets only.</td>
+</tr>
+</table>
 
-I work in IT infrastructure and security supporting a hospital network, a regulated, high-stakes environment. I hold a B.S. in Cyber Leadership and Intelligence from Dakota State University, an NSA-designated Center of Academic Excellence in Cyber Operations, along with Security+, Network+, CASIP, and the Claude Certified Associate credential.
+## In development
 
-I am focused on bringing agent engineering and security depth into national-security and mission-driven technical work.
+**[OSIRIS](https://github.com/JRE-Lab/OSIRIS)** pulls public feeds into one searchable dashboard: news, live aircraft, sanctions and insider-threat scoring. The dashboard runs, but many of its analysis modules are not connected yet.
 
-### Contact
+## Labs
 
-- LinkedIn: [linkedin.com/in/james-ryan-elliott](https://www.linkedin.com/in/james-ryan-elliott/)
-- Email: JamesRyanElliott@proton.me
+I also keep 26 hands-on labs. A few to start with:
+
+- **Detection:** [Windows telemetry](https://github.com/JRE-Lab/windows-telemetry-detection-lab), [insider threat](https://github.com/JRE-Lab/counterintelligence-insider-threat-detection-lab), [phishing analysis](https://github.com/JRE-Lab/phishing-email-analysis-lab)
+- **Intelligence analysis:** [structured techniques](https://github.com/JRE-Lab/structured-analytic-techniques-lab), [actor mapping](https://github.com/JRE-Lab/network-of-actors-mapping-lab), [narrative tracking](https://github.com/JRE-Lab/disinformation-narrative-tracking-lab)
+
+## Background
+
+- B.S. in Cyber Leadership and Intelligence, Dakota State University
+- Claude Certified Associate, Foundations (2026)
+- CASIP, McAfee Institute (2025)
+
+I design, direct and test these projects, and build them with AI coding tools.
